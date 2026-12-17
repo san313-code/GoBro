@@ -11,7 +11,7 @@
 **Explore. Discover. Connect.**
 
 </div>
-## 🌟 About GoBro
+##🌟 About GoBro
 
 **GoBro** is an interactive 3D robot companion designed to explore and interact with a virtual world. With a futuristic metallic design, glowing blue eyes, animated movement, and simulated intelligent behaviours, GoBro brings a friendly personality to browser-based 3D exploration.
 
