@@ -4,7 +4,7 @@
 
 <div align="center">
 
-![GoBro robot standing in a moonlit sci-fi world](./Moonlit%20Sci-Fi%20Robot%20Explorer.png)
+![GoBro robot standing in a moonlit sci-fi world](./assets/Moonlit%20Sci-Fi%20Robot%20Explorer.png)
 
 ### 💙 Your Bro in Every Virtual Adventure!
 
