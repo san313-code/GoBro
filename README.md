@@ -2,6 +2,12 @@
 
 > **GoBro: Your Bro in Every Virtual Adventure!** 💙
 
+<div align="center">
+
+![GoBro robot standing in a moonlit sci-fi world](assets/Moonlit%20Sci-Fi%20Robot%20Explorer.png)
+
+</div>
+
 ## 🌟 About GoBro
 
 **GoBro** is an interactive 3D robot companion designed to explore and interact with a virtual world. With a futuristic metallic design, glowing blue eyes, animated movement, and simulated intelligent behaviours, GoBro brings a friendly personality to browser-based 3D exploration.
