@@ -1,6 +1,7 @@
 # 🤖 GoBro | Your Friendly Virtual AI Companion
 
 > **GoBro: Your Bro in Every Virtual Adventure!** 💙
+
 <div align="center">
 
 ![GoBro robot standing in a moonlit sci-fi world](./Moonlit%20Sci-Fi%20Robot%20Explorer.png)
