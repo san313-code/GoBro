@@ -2,29 +2,15 @@
 
 > **GoBro: Your Bro in Every Virtual Adventure!** 💙
 
- <div align="center">
+<div align="center">
 
-  <h1>🤖 GoBro</h1>
+![GoBro robot standing in a moonlit sci-fi world](./assets/Moonlit%20Sci-Fi%20Robot%20Explorer.png)
 
-  <h3>Your Friendly Virtual AI Companion</h3>
+### 💙 Your Bro in Every Virtual Adventure!
 
-  <br>
-
-  <img
-    src="./assets/Moonlit%20Sci-Fi%20Robot%20Explorer.png"
-    alt="GoBro robot standing in a moonlit sci-fi world"
-    width="450"
-  >
-
-  <br><br>
-
-  <h3>💙 Your Bro in Every Virtual Adventure!</h3>
-
-  <p><strong>Explore • Discover • Connect</strong></p>
+**Explore. Discover. Connect.**
 
 </div>
-
-
 ## 🌟 About GoBro
 
 **GoBro** is an interactive 3D robot companion designed to explore and interact with a virtual world. With a futuristic metallic design, glowing blue eyes, animated movement, and simulated intelligent behaviours, GoBro brings a friendly personality to browser-based 3D exploration.
@@ -110,3 +96,4 @@ GitHub: [@san313-code](https://github.com/san313-code)
 ---
 
 **GoBro 🤖💙 | Your Bro in Every Virtual Adventure!**
+
