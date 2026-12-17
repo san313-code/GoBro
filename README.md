@@ -2,15 +2,28 @@
 
 > **GoBro: Your Bro in Every Virtual Adventure!** 💙
 
-<div align="center">
+ <div align="center">
 
-![GoBro robot standing in a moonlit sci-fi world](./Moonlit%20Sci-Fi%20Robot%20Explorer.png)
+  <h1>🤖 GoBro</h1>
 
-### 💙 Your Bro in Every Virtual Adventure!
+  <h3>Your Friendly Virtual AI Companion</h3>
 
-**Explore. Discover. Connect.**
+  <br>
 
-</div> 
+  <img
+    src="./assets/Moonlit%20Sci-Fi%20Robot%20Explorer.png"
+    alt="GoBro robot standing in a moonlit sci-fi world"
+    width="450"
+  >
+
+  <br><br>
+
+  <h3>💙 Your Bro in Every Virtual Adventure!</h3>
+
+  <p><strong>Explore • Discover • Connect</strong></p>
+
+</div>
+
 
 ## 🌟 About GoBro
 
