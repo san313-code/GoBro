@@ -11,3 +11,8 @@ kbd{color:var(--eye);font:inherit;font-weight:600}
 #help{bottom:calc(12px + env(safe-area-inset-bottom,0px));left:12px;color:var(--dim)}
 #prompt{bottom:calc(24px + env(safe-area-inset-bottom,0px));left:50%;transform:translateX(-50%);display:none;font-size:14px;white-space:nowrap}
 @media (max-width:560px){#help{font-size:11px}}
+#wx{top:calc(12px + env(safe-area-inset-top,0px));right:12px;pointer-events:auto;color:var(--dim);text-align:right;display:flex;flex-direction:column;gap:4px}
+#wx .row{display:flex;gap:4px;flex-wrap:wrap;justify-content:flex-end}
+#wx button{font:inherit;font-size:11.5px;color:var(--dim);background:rgba(255,255,255,.07);border:0;border-radius:7px;padding:4px 8px;cursor:pointer}
+#wx button.on{background:var(--eye);color:#06121f;font-weight:600}
+@media (max-width:560px){#wx{max-width:190px}}
